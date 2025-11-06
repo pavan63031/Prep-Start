@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What is the most effective way to answer 'Tell me about yourself'?",
+    "correct_answer": "Briefly summarize your education, experience, and career goals",
+    "incorrect_answers": [
+      "Recite your resume word for word",
+      "Talk about your personal hobbies only",
+      "Describe your family background in detail"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "When asked about your weaknesses, what is the best approach?",
+    "correct_answer": "Mention a weakness and explain how you’re improving it",
+    "incorrect_answers": [
+      "Say you have no weaknesses",
+      "Blame your colleagues for your mistakes",
+      "Mention an irrelevant weakness like 'I love pizza'"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What does the STAR method stand for in HR interviews?",
+    "correct_answer": "Situation, Task, Action, Result",
+    "incorrect_answers": [
+      "Strategy, Time, Action, Review",
+      "Scenario, Thought, Action, Response",
+      "Step, Task, Answer, Response"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "When asked 'Why do you want to work here?', what is the best type of answer?",
+    "correct_answer": "Focus on how the company’s goals align with your skills and values",
+    "incorrect_answers": [
+      "Say you need a job urgently",
+      "Talk only about the salary and perks",
+      "Mention you want experience for a better job"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "Which of the following best shows teamwork skills?",
+    "correct_answer": "Collaborating effectively with others to achieve a common goal",
+    "incorrect_answers": [
+      "Doing all the work alone",
+      "Avoiding group discussions",
+      "Taking credit for team success"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What should you focus on when asked 'What motivates you?'",
+    "correct_answer": "Highlight passion for learning and achieving meaningful results",
+    "incorrect_answers": [
+      "Say only money and benefits motivate you",
+      "Say you’re not sure yet",
+      "Mention you prefer easy tasks"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "How should you respond if asked about your salary expectations?",
+    "correct_answer": "Provide a well-researched salary range based on market standards",
+    "incorrect_answers": [
+      "Refuse to answer completely",
+      "Quote an unrealistic figure",
+      "Say any amount is fine"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "Which quality is NOT ideal to mention in an interview?",
+    "correct_answer": "Overconfidence",
+    "incorrect_answers": [
+      "Adaptability",
+      "Teamwork",
+      "Discipline"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What is the best way to handle stress at work?",
+    "correct_answer": "Stay calm, prioritize tasks, and plan your work effectively",
+    "incorrect_answers": [
+      "Ignore deadlines and relax",
+      "Blame others for the stress",
+      "Work without any breaks or planning"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What’s the best way to end an interview?",
+    "correct_answer": "Thank the interviewer and ask thoughtful questions about the role",
+    "incorrect_answers": [
+      "Leave immediately without saying anything",
+      "Ask about salary first",
+      "Complain about the process"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "When an interviewer asks 'What are your career goals?', what is the best way to answer?",
+    "correct_answer": "Relate your career goals to the company’s growth and long-term opportunities",
+    "incorrect_answers": [
+      "Say you don’t have any goals yet",
+      "Mention unrelated personal goals",
+      "Talk about switching fields soon"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What is the most effective way to demonstrate leadership experience?",
+    "correct_answer": "Describe a situation where you guided a team to achieve a goal",
+    "incorrect_answers": [
+      "Talk about working alone",
+      "Say leadership is not important",
+      "Give generic statements about confidence"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "When asked about conflict at work, how should you respond?",
+    "correct_answer": "Explain a real example and focus on how you resolved it professionally",
+    "incorrect_answers": [
+      "Say you never had conflicts",
+      "Blame others for every issue",
+      "Complain about previous colleagues"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "How should you handle a question about your failures?",
+    "correct_answer": "Acknowledge the failure and explain what you learned from it",
+    "incorrect_answers": [
+      "Deny ever failing",
+      "Blame others for the outcome",
+      "Avoid answering directly"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What is the key purpose of behavioral interview questions?",
+    "correct_answer": "To assess how you acted in past situations to predict future behavior",
+    "incorrect_answers": [
+      "To test your memory",
+      "To check your personality type only",
+      "To see how fast you can answer"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "If an interviewer challenges your answer, what should you do?",
+    "correct_answer": "Stay calm, listen, and explain your reasoning confidently",
+    "incorrect_answers": [
+      "Argue aggressively",
+      "Change your answer immediately",
+      "Ignore the question"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What is the best response to 'Describe your ideal work environment'?",
+    "correct_answer": "Mention qualities like teamwork, growth, and learning opportunities",
+    "incorrect_answers": [
+      "Say you prefer minimal work",
+      "Say you dislike supervision",
+      "Talk about unrelated office perks"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "What should you do if you don't know an answer during an interview?",
+    "correct_answer": "Admit it honestly and explain how you would find the answer",
+    "incorrect_answers": [
+      "Make up an answer",
+      "Stay silent",
+      "Say it's not your problem"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "Which answer best reflects emotional intelligence?",
+    "correct_answer": "Understanding and managing your emotions and empathizing with others",
+    "incorrect_answers": [
+      "Avoiding emotional situations",
+      "Ignoring team members’ feelings",
+      "Acting without thinking"
+    ]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "Interview: HR & Personality",
+    "question": "Why do employers ask about your hobbies?",
+    "correct_answer": "To understand your personality and cultural fit with the company",
+    "incorrect_answers": [
+      "To check if you have expensive hobbies",
+      "To judge your personal life",
+      "To test your storytelling skills"
+    ]
+  }
+]

@@ -1,0 +1,346 @@
+[
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is used for implementing recursion in programming?",
+    "correct_answer": "Stack",
+    "incorrect_answers": ["Queue", "Linked List", "Array"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the time complexity of inserting an element at the beginning of a singly linked list?",
+    "correct_answer": "O(1)",
+    "incorrect_answers": ["O(n)", "O(log n)", "O(n^2)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which traversal of a binary tree is used to get the nodes in non-decreasing order?",
+    "correct_answer": "Inorder traversal",
+    "incorrect_answers": ["Preorder traversal", "Postorder traversal", "Level-order traversal"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "In a max-heap, the parent node is always _______ than its children.",
+    "correct_answer": "Greater",
+    "incorrect_answers": ["Smaller", "Equal", "Unrelated"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the worst-case time complexity of quicksort?",
+    "correct_answer": "O(n^2)",
+    "incorrect_answers": ["O(n log n)", "O(n)", "O(log n)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the average-case time complexity of searching an element in a balanced BST?",
+    "correct_answer": "O(log n)",
+    "incorrect_answers": ["O(n)", "O(n log n)", "O(1)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is most suitable for implementing a priority queue?",
+    "correct_answer": "Heap",
+    "incorrect_answers": ["Stack", "Queue", "Linked List"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which graph traversal algorithm uses a queue?",
+    "correct_answer": "Breadth-First Search (BFS)",
+    "incorrect_answers": ["Depth-First Search (DFS)", "Dijkstra’s algorithm", "Prim’s algorithm"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the space complexity of merge sort?",
+    "correct_answer": "O(n)",
+    "incorrect_answers": ["O(1)", "O(log n)", "O(n log n)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure allows deletion of both ends efficiently?",
+    "correct_answer": "Deque",
+    "incorrect_answers": ["Queue", "Stack", "Linked List"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the time complexity of inserting an element at the end of a circular linked list if tail is known?",
+    "correct_answer": "O(1)",
+    "incorrect_answers": ["O(n)", "O(log n)", "O(n log n)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which algorithm is used to find the shortest path in a weighted graph without negative weights?",
+    "correct_answer": "Dijkstra's algorithm",
+    "incorrect_answers": ["Bellman-Ford algorithm", "Floyd-Warshall algorithm", "Prim's algorithm"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which of the following is a self-balancing binary search tree?",
+    "correct_answer": "AVL tree",
+    "incorrect_answers": ["Binary Heap", "Red-Black Graph", "Splay List"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "In hashing, what is the worst-case time complexity of searching using chaining?",
+    "correct_answer": "O(n)",
+    "incorrect_answers": ["O(1)", "O(log n)", "O(n log n)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which sorting algorithm is stable and uses divide and conquer?",
+    "correct_answer": "Merge Sort",
+    "incorrect_answers": ["Quick Sort", "Heap Sort", "Selection Sort"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is used in implementing recursion in most programming languages?",
+    "correct_answer": "Call Stack",
+    "incorrect_answers": ["Queue", "Heap", "Array"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "In a doubly linked list, how many pointers does each node have?",
+    "correct_answer": "2",
+    "incorrect_answers": ["1", "3", "4"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the time complexity of accessing an element in an array by index?",
+    "correct_answer": "O(1)",
+    "incorrect_answers": ["O(n)", "O(log n)", "O(n^2)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which traversal is used in a heap to delete the maximum element?",
+    "correct_answer": "Level-order traversal",
+    "incorrect_answers": ["Preorder traversal", "Inorder traversal", "Postorder traversal"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is used in implementing LRU cache?",
+    "correct_answer": "Doubly Linked List + HashMap",
+    "incorrect_answers": ["Stack", "Queue", "Heap"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "In a directed acyclic graph (DAG), which algorithm is used for scheduling tasks?",
+    "correct_answer": "Topological Sort",
+    "incorrect_answers": ["BFS", "DFS", "Dijkstra"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the height of a balanced binary search tree with n nodes?",
+    "correct_answer": "O(log n)",
+    "incorrect_answers": ["O(n)", "O(n log n)", "O(1)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which algorithm finds the minimum spanning tree of a weighted graph?",
+    "correct_answer": "Prim's algorithm",
+    "incorrect_answers": ["Dijkstra's algorithm", "Kruskal's algorithm", "Floyd-Warshall algorithm"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "In a graph, which representation is more space-efficient for sparse graphs?",
+    "correct_answer": "Adjacency list",
+    "incorrect_answers": ["Adjacency matrix", "Edge list", "Incidence matrix"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the time complexity of heapify operation in a binary heap?",
+    "correct_answer": "O(log n)",
+    "incorrect_answers": ["O(n)", "O(n log n)", "O(1)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is used in BFS traversal of a graph?",
+    "correct_answer": "Queue",
+    "incorrect_answers": ["Stack", "Heap", "Set"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which algorithm is used to detect cycles in a directed graph?",
+    "correct_answer": "DFS with recursion stack",
+    "incorrect_answers": ["BFS", "Dijkstra", "Prim"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the worst-case time complexity of deleting a node in a binary search tree?",
+    "correct_answer": "O(n)",
+    "incorrect_answers": ["O(log n)", "O(1)", "O(n log n)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is used in implementing undo functionality in editors?",
+    "correct_answer": "Stack",
+    "incorrect_answers": ["Queue", "Heap", "Array"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which sorting algorithm is in-place and has worst-case O(n^2) complexity?",
+    "correct_answer": "Quick Sort",
+    "incorrect_answers": ["Merge Sort", "Heap Sort", "Bubble Sort"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which traversal is used to clone a binary tree?",
+    "correct_answer": "Preorder traversal",
+    "incorrect_answers": ["Inorder traversal", "Postorder traversal", "Level-order traversal"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is used to implement priority queues efficiently?",
+    "correct_answer": "Heap",
+    "incorrect_answers": ["Stack", "Queue", "Array"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which algorithm finds strongly connected components in a graph?",
+    "correct_answer": "Kosaraju's algorithm",
+    "incorrect_answers": ["Prim's algorithm", "Dijkstra's algorithm", "Floyd-Warshall algorithm"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the average-case time complexity of quicksort?",
+    "correct_answer": "O(n log n)",
+    "incorrect_answers": ["O(n^2)", "O(n)", "O(log n)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which search algorithm is used for a sorted array?",
+    "correct_answer": "Binary search",
+    "incorrect_answers": ["Linear search", "DFS", "BFS"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the maximum number of nodes at level h in a binary tree?",
+    "correct_answer": "2^(h-1)",
+    "incorrect_answers": ["h", "2h", "2^h"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure can efficiently support both insert and find-min operations?",
+    "correct_answer": "Min-heap",
+    "incorrect_answers": ["Stack", "Queue", "Linked List"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which algorithm is used for cycle detection in an undirected graph?",
+    "correct_answer": "Union-Find",
+    "incorrect_answers": ["DFS recursion stack", "BFS", "Prim's algorithm"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the space complexity of BFS?",
+    "correct_answer": "O(V)",
+    "incorrect_answers": ["O(E)", "O(log V)", "O(1)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is used in implementing depth-limited search?",
+    "correct_answer": "Stack",
+    "incorrect_answers": ["Queue", "Heap", "Priority Queue"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "What is the amortized time complexity of insertion in a dynamic array?",
+    "correct_answer": "O(1)",
+    "incorrect_answers": ["O(n)", "O(log n)", "O(n log n)"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which algorithm is used to find articulation points in a graph?",
+    "correct_answer": "DFS with low values",
+    "incorrect_answers": ["BFS", "Prim's algorithm", "Dijkstra's algorithm"]
+  },
+  {
+    "type": "multiple",
+    "difficulty": "hard",
+    "category": "DSA",
+    "question": "Which data structure is used in implementing Dijkstra's algorithm efficiently?",
+    "correct_answer": "Min-heap (priority queue)",
+    "incorrect_answers": ["Queue", "Stack", "Array"]
+  }
+]
